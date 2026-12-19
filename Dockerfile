@@ -1,5 +1,5 @@
 # SecureDev v2.0 - imagen endurecida
-FROM python:3.15.1-slim
+FROM python:3.15.3-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 WORKDIR /app
 COPY requirements.txt .
